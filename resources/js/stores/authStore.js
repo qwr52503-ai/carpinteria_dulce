@@ -48,6 +48,8 @@ export const useAuthStore = defineStore('auth', {
         async logout() {
             try {
                 await authService.logout();
+            } catch {
+                // Si la sesión ya había expirado, limpiamos el estado local igual
             } finally {
                 this.usuario = null;
             }

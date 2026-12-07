@@ -136,10 +136,14 @@ class AuthController extends Controller
 
     public function usuario(Request $request): JsonResponse
     {
-        /** @var Usuario $usuario */
-        $usuario = $request->user()->load('cliente');
+        /** @var Usuario|null $usuario */
+        $usuario = $request->user();
+        if ($usuario) {
+            $usuario->load('cliente');
+        }
 
         return response()->json([
+            'autenticado' => $usuario !== null,
             'usuario' => $usuario,
             'csrf_token' => csrf_token(),
         ]);

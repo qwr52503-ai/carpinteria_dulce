@@ -20,6 +20,8 @@ use Illuminate\Support\Facades\Route;
 // Usuarios y autenticación (públicos)
 Route::post('/usuarios/registrar', [AuthController::class, 'registrar']);
 Route::post('/auth/login', [AuthController::class, 'login']);
+Route::post('/auth/logout', [AuthController::class, 'logout']);
+Route::get('/auth/usuario', [AuthController::class, 'usuario']);
 
 // Catálogo público y estimación de cotizaciones (visitantes y clientes)
 Route::get('/categorias', [CatalogoController::class, 'categorias']);
@@ -30,9 +32,6 @@ Route::post('/cotizaciones/estimar', [CotizacionController::class, 'estimar']);
 
 // Rutas autenticadas (cliente o admin)
 Route::middleware('auth')->group(function (): void {
-    Route::post('/auth/logout', [AuthController::class, 'logout']);
-    Route::get('/auth/usuario', [AuthController::class, 'usuario']);
-
     // Seguimiento accesible para cliente dueño o admin
     Route::get('/pedidos/{id}/seguimiento', [PedidoController::class, 'seguimiento'])
         ->whereNumber('id');
