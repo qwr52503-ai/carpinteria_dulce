@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f7efe4"/>
+      <stop offset="100%" stop-color="#e7d6be"/>
+    </linearGradient>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#3a2314" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="600" height="400" fill="url(#bg)"/>
+  <circle cx="520" cy="65" r="95" fill="#ffffff" opacity="0.22"/>
+  <circle cx="70" cy="340" r="80" fill="#4a2e1b" opacity="0.05"/>
+  <rect x="22" y="20" width="150" height="28" rx="14" fill="#2e5e4e" opacity="0.9"/>
+  <text x="97" y="39" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="12" font-weight="600" fill="#ffffff">LIBRERO · MODULAR</text>
+  <g filter="url(#sh)">
+    
+        <ellipse cx="300" cy="346" rx="145" ry="14" fill="#4a2e1b" opacity="0.14"/>
+        <rect x="190" y="56" width="220" height="282" rx="4" fill="#5e371a"/>
+        <rect x="204" y="70" width="192" height="54" fill="#d9c3a5"/>
+        <rect x="204" y="136" width="192" height="54" fill="#d9c3a5"/>
+        <rect x="204" y="202" width="192" height="54" fill="#d9c3a5"/>
+        <rect x="204" y="268" width="192" height="56" fill="#d9c3a5"/>
+        <rect x="214" y="84" width="18" height="40" fill="#2e5e4e"/>
+        <rect x="236" y="90" width="14" height="34" fill="#8b5a2b"/>
+        <rect x="330" y="150" width="16" height="40" fill="#4a2e1b"/>
+        <rect x="350" y="144" width="22" height="46" fill="#2e5e4e"/>
+        <rect x="220" y="216" width="18" height="40" fill="#9a6434"/>
+        <rect x="295" y="280" width="22" height="44" fill="#6d3a1f"/>
+    
+  </g>
+  <text x="300" y="376" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="#3a2314">Librero Modular Biblioteca</text>
+</svg>

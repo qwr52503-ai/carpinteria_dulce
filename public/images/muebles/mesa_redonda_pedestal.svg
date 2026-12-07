@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8f2e8"/>
+      <stop offset="100%" stop-color="#ead7be"/>
+    </linearGradient>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#3a2314" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="600" height="400" fill="url(#bg)"/>
+  <circle cx="520" cy="65" r="95" fill="#ffffff" opacity="0.22"/>
+  <circle cx="70" cy="340" r="80" fill="#4a2e1b" opacity="0.05"/>
+  <rect x="22" y="20" width="150" height="28" rx="14" fill="#5b3418" opacity="0.9"/>
+  <text x="97" y="39" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="12" font-weight="600" fill="#ffffff">MESA · REDONDA</text>
+  <g filter="url(#sh)">
+    
+        <ellipse cx="300" cy="330" rx="130" ry="18" fill="#4a2e1b" opacity="0.14"/>
+        <polygon points="235,326 365,326 330,302 270,302" fill="#5b3418"/>
+        <rect x="282" y="195" width="36" height="110" rx="12" fill="#6f411f"/>
+        <ellipse cx="300" cy="242" rx="26" ry="10" fill="#88532a"/>
+        <ellipse cx="300" cy="176" rx="175" ry="38" fill="#a06838"/>
+        <ellipse cx="300" cy="170" rx="168" ry="32" fill="#b57a47"/>
+        <path d="M125,176 A175,38 0 0,0 475,176 L475,190 A175,38 0 0,1 125,190 Z" fill="#73451f"/>
+    
+  </g>
+  <text x="300" y="376" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="#3a2314">Mesa Redonda Pedestal Clásico</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#f7efe4"/><stop offset="100%" stop-color="#e7d6be"/></linearGradient>
+    <linearGradient id="woodTop" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#8b5a2b"/><stop offset="50%" stop-color="#a86f3d"/><stop offset="100%" stop-color="#7a4b22"/></linearGradient>
+    <linearGradient id="woodDark" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#623b1c"/><stop offset="100%" stop-color="#452711"/></linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#bg)"/>
+  <ellipse cx="300" cy="332" rx="205" ry="18" fill="#4a2e1b" opacity="0.14"/>
+  <rect x="135" y="198" width="22" height="128" rx="4" fill="url(#woodDark)"/>
+  <rect x="443" y="198" width="22" height="128" rx="4" fill="url(#woodDark)"/>
+  <rect x="170" y="200" width="16" height="110" rx="3" fill="#523017" opacity="0.85"/>
+  <rect x="414" y="200" width="16" height="110" rx="3" fill="#523017" opacity="0.85"/>
+  <rect x="145" y="195" width="310" height="22" fill="#5a361a"/>
+  <polygon points="88,162 512,162 490,196 110,196" fill="url(#woodTop)"/>
+  <rect x="108" y="192" width="384" height="12" rx="3" fill="#6b411f"/>
+  <line x1="120" y1="176" x2="480" y2="176" stroke="#623b1c" stroke-width="2" opacity="0.35"/>
+  <text x="300" y="372" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#4a2e1b" font-weight="bold">Mesa Artesanal de Madera</text>
+</svg>

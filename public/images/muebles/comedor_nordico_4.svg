@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f6f3ec"/>
+      <stop offset="100%" stop-color="#e5dccb"/>
+    </linearGradient>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#3a2314" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="600" height="400" fill="url(#bg)"/>
+  <circle cx="520" cy="65" r="95" fill="#ffffff" opacity="0.22"/>
+  <circle cx="70" cy="340" r="80" fill="#4a2e1b" opacity="0.05"/>
+  <rect x="22" y="20" width="150" height="28" rx="14" fill="#8b5a2b" opacity="0.9"/>
+  <text x="97" y="39" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="12" font-weight="600" fill="#ffffff">COMEDOR · 4 PERSONAS</text>
+  <g filter="url(#sh)">
+    
+        <ellipse cx="300" cy="334" rx="185" ry="16" fill="#4a2e1b" opacity="0.12"/>
+        <rect x="218" y="116" width="60" height="68" rx="8" fill="#c2935b"/>
+        <rect x="322" y="116" width="60" height="68" rx="8" fill="#c2935b"/>
+        <rect x="136" y="142" width="38" height="176" rx="8" fill="#b38449"/>
+        <rect x="142" y="214" width="50" height="16" rx="4" fill="#d4a76a"/>
+        <rect x="426" y="142" width="38" height="176" rx="8" fill="#b38449"/>
+        <rect x="408" y="214" width="50" height="16" rx="4" fill="#d4a76a"/>
+        <rect x="192" y="176" width="216" height="20" rx="8" fill="#d4a76a"/>
+        <polygon points="216,196 232,196 208,324 194,324" fill="#b38449"/>
+        <polygon points="368,196 384,196 406,324 392,324" fill="#b38449"/>
+    
+  </g>
+  <text x="300" y="376" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="#3a2314">Comedor Nórdico para 4 Personas</text>
+</svg>

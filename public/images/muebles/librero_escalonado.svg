@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f5f1ea"/>
+      <stop offset="100%" stop-color="#e3d8c7"/>
+    </linearGradient>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#3a2314" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="600" height="400" fill="url(#bg)"/>
+  <circle cx="520" cy="65" r="95" fill="#ffffff" opacity="0.22"/>
+  <circle cx="70" cy="340" r="80" fill="#4a2e1b" opacity="0.05"/>
+  <rect x="22" y="20" width="150" height="28" rx="14" fill="#6d411f" opacity="0.9"/>
+  <text x="97" y="39" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="12" font-weight="600" fill="#ffffff">LIBRERO · ESCALONADO</text>
+  <g filter="url(#sh)">
+    
+        <ellipse cx="300" cy="344" rx="185" ry="14" fill="#4a2e1b" opacity="0.13"/>
+        <polygon points="130,334 130,254 215,254 215,174 300,174 300,94 468,94 468,334" fill="#6d411f"/>
+        <rect x="144" y="268" width="68" height="54" fill="#efe2d0"/>
+        <rect x="224" y="268" width="72" height="54" fill="#efe2d0"/>
+        <rect x="308" y="268" width="72" height="54" fill="#efe2d0"/>
+        <rect x="390" y="268" width="66" height="54" fill="#efe2d0"/>
+        <rect x="224" y="188" width="72" height="68" fill="#efe2d0"/>
+        <rect x="308" y="188" width="72" height="68" fill="#efe2d0"/>
+        <rect x="390" y="188" width="66" height="68" fill="#efe2d0"/>
+        <rect x="308" y="108" width="72" height="68" fill="#efe2d0"/>
+        <rect x="390" y="108" width="66" height="68" fill="#efe2d0"/>
+        <rect x="320" y="128" width="16" height="48" fill="#2e5e4e"/>
+        <rect x="240" y="208" width="16" height="48" fill="#8b5a2b"/>
+    
+  </g>
+  <text x="300" y="376" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="#3a2314">Librero Escalonado Contemporáneo</text>
+</svg>

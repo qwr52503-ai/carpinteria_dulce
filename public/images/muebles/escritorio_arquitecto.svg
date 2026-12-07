@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f4f0e8"/>
+      <stop offset="100%" stop-color="#e2d7c5"/>
+    </linearGradient>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#3a2314" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="600" height="400" fill="url(#bg)"/>
+  <circle cx="520" cy="65" r="95" fill="#ffffff" opacity="0.22"/>
+  <circle cx="70" cy="340" r="80" fill="#4a2e1b" opacity="0.05"/>
+  <rect x="22" y="20" width="150" height="28" rx="14" fill="#5e371a" opacity="0.9"/>
+  <text x="97" y="39" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="12" font-weight="600" fill="#ffffff">ESCRITORIO · ARQUITECTO</text>
+  <g filter="url(#sh)">
+    
+        <ellipse cx="300" cy="336" rx="215" ry="15" fill="#4a2e1b" opacity="0.14"/>
+        <polygon points="124,162 144,162 118,328 100,328" fill="#5e371a"/>
+        <polygon points="154,162 174,162 200,328 182,328" fill="#5e371a"/>
+        <polygon points="426,162 446,162 418,328 400,328" fill="#5e371a"/>
+        <polygon points="456,162 476,162 500,328 482,328" fill="#5e371a"/>
+        <rect x="112" y="274" width="376" height="14" rx="3" fill="#7a4b2a"/>
+        <polygon points="90,130 510,130 496,164 104,164" fill="#b37b48"/>
+        <rect x="210" y="138" width="140" height="18" rx="2" fill="#faf6f0" opacity="0.85"/>
+    
+  </g>
+  <text x="300" y="376" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="#3a2314">Escritorio Arquitecto Mesa Amplia</text>
+</svg>

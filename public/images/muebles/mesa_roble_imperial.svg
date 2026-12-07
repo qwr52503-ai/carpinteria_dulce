@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f7efe4"/>
+      <stop offset="100%" stop-color="#e6d3ba"/>
+    </linearGradient>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#3a2314" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="600" height="400" fill="url(#bg)"/>
+  <circle cx="520" cy="65" r="95" fill="#ffffff" opacity="0.22"/>
+  <circle cx="70" cy="340" r="80" fill="#4a2e1b" opacity="0.05"/>
+  <rect x="22" y="20" width="150" height="28" rx="14" fill="#2e5e4e" opacity="0.9"/>
+  <text x="97" y="39" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="12" font-weight="600" fill="#ffffff">MESA · ROBLE</text>
+  <g filter="url(#sh)">
+    
+        <ellipse cx="300" cy="332" rx="205" ry="16" fill="#4a2e1b" opacity="0.14"/>
+        <rect x="135" y="196" width="22" height="130" rx="4" fill="#5e371a"/>
+        <rect x="443" y="196" width="22" height="130" rx="4" fill="#5e371a"/>
+        <rect x="172" y="198" width="16" height="108" rx="3" fill="#4a2b14"/>
+        <rect x="412" y="198" width="16" height="108" rx="3" fill="#4a2b14"/>
+        <rect x="145" y="192" width="310" height="20" fill="#6d411f"/>
+        <polygon points="88,160 512,160 490,194 110,194" fill="#9c6434"/>
+        <rect x="108" y="190" width="384" height="12" rx="3" fill="#73451f"/>
+    
+  </g>
+  <text x="300" y="376" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="#3a2314">Mesa Artesanal Roble Imperial</text>
+</svg>

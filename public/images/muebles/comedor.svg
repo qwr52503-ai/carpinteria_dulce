@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#f7efe4"/><stop offset="100%" stop-color="#e7d6be"/></linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#bg)"/>
+  <ellipse cx="300" cy="336" rx="225" ry="18" fill="#4a2e1b" opacity="0.14"/>
+  <!-- Sillas traseras -->
+  <rect x="180" y="110" width="56" height="74" rx="5" fill="#7a4b2a"/>
+  <rect x="272" y="110" width="56" height="74" rx="5" fill="#7a4b2a"/>
+  <rect x="364" y="110" width="56" height="74" rx="5" fill="#7a4b2a"/>
+  <!-- Sillas cabecera -->
+  <rect x="78" y="128" width="44" height="194" rx="5" fill="#5c361a"/>
+  <rect x="86" y="216" width="58" height="18" rx="4" fill="#2e5e4e"/>
+  <rect x="128" y="230" width="12" height="92" fill="#5c361a"/>
+  <rect x="478" y="128" width="44" height="194" rx="5" fill="#5c361a"/>
+  <rect x="456" y="216" width="58" height="18" rx="4" fill="#2e5e4e"/>
+  <rect x="460" y="230" width="12" height="92" fill="#5c361a"/>
+  <!-- Mesa central -->
+  <rect x="150" y="176" width="300" height="22" rx="5" fill="#9a6434"/>
+  <rect x="176" y="198" width="22" height="128" rx="3" fill="#4a2e1b"/>
+  <rect x="402" y="198" width="22" height="128" rx="3" fill="#4a2e1b"/>
+  <rect x="190" y="198" width="220" height="16" fill="#623b1c"/>
+  <text x="300" y="376" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#4a2e1b" font-weight="bold">Comedor Familiar Encino Real</text>
+</svg>

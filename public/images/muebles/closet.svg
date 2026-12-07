@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#f7efe4"/><stop offset="100%" stop-color="#e7d6be"/></linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#bg)"/>
+  <ellipse cx="300" cy="346" rx="205" ry="15" fill="#4a2e1b" opacity="0.14"/>
+  <rect x="112" y="54" width="376" height="284" rx="5" fill="#4a2e1b"/>
+  <!-- Maleteros superiores -->
+  <rect x="124" y="66" width="112" height="52" rx="2" fill="#8b5a2b"/>
+  <rect x="244" y="66" width="112" height="52" rx="2" fill="#8b5a2b"/>
+  <rect x="364" y="66" width="112" height="52" rx="2" fill="#8b5a2b"/>
+  <!-- Secciones con puertas corredizas -->
+  <rect x="124" y="128" width="112" height="198" rx="2" fill="#a66f3e"/>
+  <rect x="244" y="128" width="112" height="198" rx="2" fill="#955f31"/>
+  <rect x="364" y="128" width="112" height="198" rx="2" fill="#a66f3e"/>
+  <rect x="224" y="198" width="6" height="56" rx="3" fill="#f1d9b5"/>
+  <rect x="344" y="198" width="6" height="56" rx="3" fill="#f1d9b5"/>
+  <rect x="464" y="198" width="6" height="56" rx="3" fill="#f1d9b5"/>
+  <line x1="120" y1="124" x2="480" y2="124" stroke="#f1d9b5" stroke-width="2" opacity="0.6"/>
+  <text x="300" y="378" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#4a2e1b" font-weight="bold">Closet Vestidor a la Medida</text>
+</svg>

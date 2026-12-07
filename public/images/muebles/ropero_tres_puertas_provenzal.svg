@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8f1e6"/>
+      <stop offset="100%" stop-color="#e6d4bc"/>
+    </linearGradient>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#3a2314" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="600" height="400" fill="url(#bg)"/>
+  <circle cx="520" cy="65" r="95" fill="#ffffff" opacity="0.22"/>
+  <circle cx="70" cy="340" r="80" fill="#4a2e1b" opacity="0.05"/>
+  <rect x="22" y="20" width="150" height="28" rx="14" fill="#6b411f" opacity="0.9"/>
+  <text x="97" y="39" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="12" font-weight="600" fill="#ffffff">ROPERO · PROVENZAL</text>
+  <g filter="url(#sh)">
+    
+        <ellipse cx="300" cy="346" rx="195" ry="15" fill="#4a2e1b" opacity="0.15"/>
+        <polygon points="124,66 476,66 462,82 138,82" fill="#4a2e1b"/>
+        <rect x="136" y="82" width="328" height="248" rx="3" fill="#6b411f"/>
+        <rect x="148" y="94" width="96" height="224" rx="3" fill="#9a6434" stroke="#4a2e1b" stroke-width="2"/>
+        <rect x="252" y="94" width="96" height="224" rx="3" fill="#b47b47" stroke="#4a2e1b" stroke-width="2"/>
+        <rect x="356" y="94" width="96" height="224" rx="3" fill="#9a6434" stroke="#4a2e1b" stroke-width="2"/>
+        <rect x="266" y="110" width="68" height="140" rx="4" fill="#dce5e1" opacity="0.85"/>
+        <circle cx="232" cy="204" r="5" fill="#f1d9b5"/>
+        <circle cx="264" cy="204" r="5" fill="#f1d9b5"/>
+        <circle cx="368" cy="204" r="5" fill="#f1d9b5"/>
+    
+  </g>
+  <text x="300" y="376" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="#3a2314">Ropero Artesanal Tres Puertas Provenzal</text>
+</svg>

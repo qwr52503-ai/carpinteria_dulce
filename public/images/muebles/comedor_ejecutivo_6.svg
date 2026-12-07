@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f5ede3"/>
+      <stop offset="100%" stop-color="#e2d0ba"/>
+    </linearGradient>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#3a2314" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="600" height="400" fill="url(#bg)"/>
+  <circle cx="520" cy="65" r="95" fill="#ffffff" opacity="0.22"/>
+  <circle cx="70" cy="340" r="80" fill="#4a2e1b" opacity="0.05"/>
+  <rect x="22" y="20" width="150" height="28" rx="14" fill="#4a2e1b" opacity="0.9"/>
+  <text x="97" y="39" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="12" font-weight="600" fill="#ffffff">COMEDOR · 6 PERSONAS</text>
+  <g filter="url(#sh)">
+    
+        <ellipse cx="300" cy="336" rx="220" ry="16" fill="#4a2e1b" opacity="0.15"/>
+        <rect x="196" y="102" width="54" height="78" rx="6" fill="#4a2e1b"/>
+        <rect x="273" y="102" width="54" height="78" rx="6" fill="#4a2e1b"/>
+        <rect x="350" y="102" width="54" height="78" rx="6" fill="#4a2e1b"/>
+        <rect x="86" y="114" width="46" height="208" rx="8" fill="#3a2314"/>
+        <rect x="468" y="114" width="46" height="208" rx="8" fill="#3a2314"/>
+        <polygon points="138,170 462,170 448,194 152,194" fill="#7c4c24"/>
+        <polygon points="222,194 252,194 218,326 190,326" fill="#4a2e1b"/>
+        <polygon points="348,194 378,194 410,326 382,326" fill="#4a2e1b"/>
+    
+  </g>
+  <text x="300" y="376" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="#3a2314">Comedor Ejecutivo 6 Personas Acabado Fino</text>
+</svg>
