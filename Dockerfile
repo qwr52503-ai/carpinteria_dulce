@@ -21,4 +21,4 @@ RUN composer install --no-dev --optimize-autoloader --no-interaction \
     && chown -R www-data:www-data storage bootstrap/cache \
     && chmod -R 775 storage bootstrap/cache
 
-CMD bash -c 'PORT_TO_USE="${PORT:-80}"; sed -ri -e "s/Listen 80/Listen ${PORT_TO_USE}/g" /etc/apache2/ports.conf; sed -ri -e "s/<VirtualHost \:80>/<VirtualHost \:${PORT_TO_USE}>/g" /etc/apache2/sites-available/000-default.conf; php artisan config:clear; php artisan migrate --force || true; exec apache2-foreground'
+CMD bash -c 'PORT_TO_USE="${PORT:-80}"; echo "Listen ${PORT_TO_USE}" > /etc/apache2/ports.conf; printf "<VirtualHost *:${PORT_TO_USE}>\n\tDocumentRoot /var/www/html/public\n\t<Directory /var/www/html/public>\n\t\tOptions Indexes FollowSymLinks\n\t\tAllowOverride All\n\t\tRequire all granted\n\t</Directory>\n\tErrorLog \${APACHE_LOG_DIR}/error.log\n\tCustomLog \${APACHE_LOG_DIR}/access.log combined\n</VirtualHost>\n" > /etc/apache2/sites-enabled/000-default.conf; php artisan config:clear; php artisan migrate --force || true; exec apache2-foreground'
