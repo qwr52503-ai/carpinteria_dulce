@@ -25,6 +25,38 @@ export class ApiError extends Error {
     }
 }
 
+const MAX_CONCURRENT_REQUESTS = 2;
+let activeRequests = 0;
+const requestQueue = [];
+
+function enqueueRequest(task) {
+    return new Promise((resolve, reject) => {
+        const run = () => {
+            activeRequests++;
+            Promise.resolve()
+                .then(task)
+                .then(resolve, reject)
+                .finally(() => {
+                    activeRequests--;
+                    if (requestQueue.length > 0) {
+                        const next = requestQueue.shift();
+                        next();
+                    }
+                });
+        };
+
+        if (activeRequests < MAX_CONCURRENT_REQUESTS) {
+            run();
+        } else {
+            requestQueue.push(run);
+        }
+    });
+}
+
+function wait(ms) {
+    return new Promise((resolve) => setTimeout(resolve, ms));
+}
+
 export async function apiRequest(url, options = {}) {
     const method = (options.method || 'GET').toUpperCase();
     const isFormData = options.body instanceof FormData;
@@ -60,16 +92,25 @@ export async function apiRequest(url, options = {}) {
                 : JSON.stringify(options.body);
     }
 
-    const response = await fetch(url, fetchOptions);
-    const contentType = response.headers.get('content-type') || '';
-    const isJson = contentType.includes('application/json');
-    const payload = isJson ? await response.json() : null;
+    const maxRetries = method === 'GET' ? 2 : 0;
 
-    if (payload && payload.csrf_token) {
-        setCsrfToken(payload.csrf_token);
-    }
+    for (let attempt = 0; attempt <= maxRetries; attempt++) {
+        const { response, payload } = await enqueueRequest(async () => {
+            const res = await fetch(url, fetchOptions);
+            const contentType = res.headers.get('content-type') || '';
+            const isJson = contentType.includes('application/json');
+            const data = isJson ? await res.json() : null;
+            return { response: res, payload: data };
+        });
 
-    if (!response.ok) {
+        if (payload && payload.csrf_token) {
+            setCsrfToken(payload.csrf_token);
+        }
+
+        if (response.ok) {
+            return payload;
+        }
+
         const firstValidationError = payload?.errors
             ? Object.values(payload.errors).flat()[0]
             : null;
@@ -77,10 +118,18 @@ export async function apiRequest(url, options = {}) {
             firstValidationError ||
             payload?.message ||
             `Error en la solicitud (HTTP ${response.status})`;
+
+        const isConnLimit =
+            response.status === 500 &&
+            /max_user_connections|1226|too many connections/i.test(message);
+
+        if (isConnLimit && attempt < maxRetries) {
+            await wait(600 * (attempt + 1));
+            continue;
+        }
+
         throw new ApiError(message, response.status, payload?.errors || null, payload);
     }
-
-    return payload;
 }
 
 export const api = {
